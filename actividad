@@ -1,0 +1,41 @@
+# Optimización de Rendimiento y Experiencia de Usuario en Proyecto Web
+
+## Contexto
+Durante el desarrollo de un proyecto académico de diseño y desarrollo web, se detectó que el sitio presentaba tiempos de carga elevados y una navegación poco intuitiva en dispositivos móviles. El objetivo era mejorar la experiencia de los usuarios sin modificar la funcionalidad principal de la aplicación.
+
+## Problema
+El principal desafío técnico consistía en optimizar el rendimiento de la página y adaptarla correctamente a distintos tamaños de pantalla. Además, las imágenes utilizadas tenían un peso excesivo y algunos estilos CSS generaban conflictos que afectaban la visualización en teléfonos celulares. 
+
+Estas dificultades provocaban una experiencia de usuario deficiente, mayor tiempo de carga y una posible pérdida de visitantes.
+
+## Acciones Realizadas
+Para solucionar el problema se llevaron a cabo las siguientes acciones:
+
+* **Optimización de imágenes:** Utilización de formatos comprimidos y dimensiones adecuadas.
+* **Reorganización del código CSS:** Eliminación de reglas redundantes para mejorar su mantenimiento.
+* **Diseño Responsive:** Implementación mediante el uso de *media queries*.
+* **Accesibilidad:** Revisión del código HTML para mejorar la estructura semántica.
+* **Pruebas:** Realización de testeos en distintos navegadores y dispositivos.
+
+### Post-mortem constructivo
+Una vez finalizadas las mejoras, se analizó el proceso de desarrollo y se identificó que gran parte de los inconvenientes podrían haberse evitado realizando pruebas de rendimiento desde las primeras etapas del proyecto. Como resultado, se decidió incorporar revisiones periódicas y pruebas en dispositivos móviles durante todo el ciclo de desarrollo, en lugar de hacerlo únicamente al final.
+
+## Aprendizajes
+Este proyecto permitió comprender la importancia de:
+1. Priorizar la experiencia del usuario desde el inicio del desarrollo.
+2. Mantener un código limpio y organizado para facilitar futuras modificaciones.
+3. Implementar pruebas continuas en diferentes dispositivos.
+4. Utilizar herramientas de control de versiones para registrar cambios y facilitar el trabajo colaborativo.
+5. Considerar los errores y observaciones como oportunidades de mejora continua.
+
+## Evidencia de Control de Versiones
+Puedes revisar el trabajo y el historial de cambios en los siguientes enlaces:
+* **Repositorio del proyecto:** [https://github.com/julieta-bonta-source/julieta-bonta.github.io](https://github.com/julieta-bonta-source/julieta-bonta.github.io)
+* **Historial de commits:** [Ver commits en GitHub](https://github.com/julieta-bonta-source/julieta-bonta.github.io/commits/main)
+
+*(Nota: He adaptado los enlaces a tu repositorio real de GitHub Pages para que tu profesor pueda hacer clic directamente).*
+
+## Reflexión sobre el Feedback Radicalmente Sincero
+Durante el desarrollo del proyecto recibí comentarios directos sobre la organización del código y la falta de documentación en algunas funciones. En un primer momento consideré que el proyecto estaba suficientemente estructurado, pero al revisar las observaciones comprendí que dificultaba el mantenimiento por parte de otros desarrolladores.
+
+Aplicar ese feedback me llevó a reorganizar el código, agregar comentarios donde era necesario y documentar mejor las decisiones técnicas. El resultado fue un proyecto más claro, fácil de entender y preparado para futuras mejoras.
